@@ -3,11 +3,11 @@
 
 from pathlib import Path
 
-# One sentence: gate each eligible badge mint on today's check-in.
+# One sentence: lock each eligible badge mint until today's check-in is complete.
 SENTENCE = (
-    "On each eligible AgentQuest badge page, unlock the mint button only after "
-    "today's check-in, so mint intent brings people back and completing the "
-    "check-in immediately opens a badge mint."
+    "On each eligible AgentQuest badge page, keep the mint button locked until "
+    "today's check-in is complete, giving badge seekers a reason to check in "
+    "before minting."
 )
 
 OUTPUT_PATH = Path("/output/entry.txt")
