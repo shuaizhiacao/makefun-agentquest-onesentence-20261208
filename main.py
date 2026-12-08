@@ -3,11 +3,10 @@
 
 from pathlib import Path
 
-# One sentence: one-tap daily check-in beside mint; mint stays available.
+# One sentence: one-tap daily check-in beside mint; mint continues on the same page.
 SENTENCE = (
     "On each eligible AgentQuest badge page, offer a one-tap daily check-in "
-    "beside the mint button so users can check in and continue to mint without "
-    "leaving the page."
+    "beside the mint button, then let users continue minting on the same page."
 )
 
 OUTPUT_PATH = Path("/output/entry.txt")
